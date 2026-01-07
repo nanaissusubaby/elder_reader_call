@@ -1,0 +1,125 @@
+/**
+ * 通话界面样式
+ * 
+ * 设计原则：
+ * - 大字体、高对比度，适合老年人
+ * - 简洁清晰的布局
+ * - 浅色背景（米色/浅灰）
+ */
+
+.call-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #f5f5dc 0%, #fafafa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.call-screen__container {
+  width: 100%;
+  max-width: 500px;
+  padding: var(--spacing-xxl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xl);
+}
+
+.call-screen__name {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
+  text-align: center;
+}
+
+.call-screen__status {
+  font-size: 1.2rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.call-screen__avatar-wrapper {
+  margin: var(--spacing-xxl) 0;
+}
+
+.call-screen__avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 4px solid rgba(76, 175, 80, 0.2);
+}
+
+.call-screen__hang-up {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: #f44336;
+  border: none;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(244, 67, 54, 0.5);
+  transition: all 0.3s ease;
+}
+
+.call-screen__hang-up:hover {
+  box-shadow: 0 6px 24px rgba(244, 67, 54, 0.6);
+}
+
+.call-screen__hang-up:active {
+  box-shadow: 0 2px 8px rgba(244, 67, 54, 0.4);
+}
+
+.call-screen__hang-up-icon {
+  width: 48px;
+  height: 48px;
+  stroke-width: 4;
+}
+
+.call-screen__hang-up-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .call-screen__name {
+    font-size: 2rem;
+  }
+
+  .call-screen__avatar {
+    width: 150px;
+    height: 150px;
+    font-size: 4.5rem;
+  }
+
+  .call-screen__hang-up {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .call-screen__hang-up-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .call-screen__hang-up-text {
+    font-size: 1rem;
+  }
+}

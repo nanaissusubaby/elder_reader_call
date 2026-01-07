@@ -1,0 +1,111 @@
+/**
+ * 主应用样式
+ * 设计原则：响应式布局、居中展示、大字体、高对比度
+ */
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  background-color: var(--color-bg-primary);
+}
+
+.app__container {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg) 0;
+}
+
+.app__header {
+  width: 100%;
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  padding: var(--spacing-lg) var(--spacing-md);
+  margin: calc(-1 * var(--spacing-lg)) calc(-1 * var(--spacing-lg)) var(--spacing-lg);
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app__title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: var(--spacing-xs);
+  line-height: 1.4;
+}
+
+.app__subtitle {
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.4;
+}
+
+.app__storytellers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  width: 100%;
+  padding: 0 var(--spacing-md);
+}
+
+.app__call-button-wrapper {
+  margin-top: var(--spacing-xl);
+}
+
+.app__error {
+  padding: var(--spacing-md);
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-base);
+  text-align: center;
+  max-width: 400px;
+  margin-top: var(--spacing-md);
+}
+
+.app__status {
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: rgba(76, 175, 80, 0.1);
+  color: var(--color-accent-green);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-base);
+  text-align: center;
+  margin-top: var(--spacing-md);
+}
+
+/* 响应式设计：移动端优化 */
+@media (max-width: 768px) {
+  .app {
+    padding: 0;
+  }
+
+  .app__container {
+    gap: var(--spacing-lg);
+    padding: 0;
+  }
+
+  .app__header {
+    margin: 0;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+
+  .app__title {
+    font-size: 1.5rem;
+  }
+
+  .app__subtitle {
+    font-size: 0.9rem;
+  }
+
+  .app__storytellers {
+    gap: var(--spacing-md);
+    padding: 0 var(--spacing-md);
+  }
+}
